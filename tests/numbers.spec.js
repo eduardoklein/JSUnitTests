@@ -15,13 +15,6 @@ const numbers = require('../src/numbers');
 */
 
 describe('2 - Implemente os casos de teste para a função `numbers`', () => {
-  it('Verifica se a função `numbers` retorna `true` quando o array contém apenas números e falso caso contrário', () => {
-    fail('Teste vazio!');
-    // Escreva um teste em que a função recebe [1, 2, 3, 4, 5] e retorna true
-    // Escreva um teste em que a função recebe [1, 2, '3', 4, 5] e retorna false
-    // Escreva um teste em que a função recebe [1, 'a', 3] e retorna false
-    // Escreva um teste em que a função recebe [' '] e retorna false
-  });
   it('Verifica se a função numbers recebe [1, 2, 3, 4, 5] e retorna true', () => {
     const arrayToBeTested = [1, 2, 3, 4, 5];  
     expect(numbers(arrayToBeTested)).toBe(true);
