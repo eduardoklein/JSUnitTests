@@ -22,4 +22,20 @@ describe('2 - Implemente os casos de teste para a função `numbers`', () => {
     // Escreva um teste em que a função recebe [1, 'a', 3] e retorna false
     // Escreva um teste em que a função recebe [' '] e retorna false
   });
+  it('Verifica se a função numbers recebe [1, 2, 3, 4, 5] e retorna true', () => {
+    const arrayToBeTested = [1, 2, 3, 4, 5];  
+    expect(numbers(arrayToBeTested)).toBe(true);
+  });
+  it(`Verifica se a função numbers recebe [1, 2, '3', 4, 5] e retorna false`, () => {
+    const arrayToBeTested = [1, 2, '3', 4, 5];
+    expect(numbers(arrayToBeTested)).toBe(false);
+  });
+  it(`Verifica se a função numbers recebe [1, 'a', 3] e retorna false`, () => {
+    const arrayToBeTested = [1, 'a', 3];
+    expect(numbers(arrayToBeTested)).toBe(false);
+  });
+  it(`Verifica se a função numbers recebe [' '] e retorna false`, () => {
+    const arrayToBeTested = [' '];
+    expect(numbers(arrayToBeTested)).toBe(false);
+  });
 });
