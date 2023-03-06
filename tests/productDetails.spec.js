@@ -57,6 +57,5 @@ describe('6 - Implemente os casos de teste para a função `productDetails`', ()
   it('Testa se quando passado parâmetros diferentes entre si, os dois objetos também são diferentes entre si.', () => {
     const result = productDetails('detergente', 'sabão');
     expect(result[0]).not.toEqual(result[1]);
-
   })
 });
